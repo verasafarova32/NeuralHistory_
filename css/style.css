@@ -1,0 +1,162 @@
+
+* {
+    box-sizing:border-box;
+}
+
+html {
+    scroll-behavior:smooth;
+}
+
+body {
+    margin:0;
+    background:#0b1222;
+    color:#e5edf9;
+    font:17px/1.7 system-ui,sans-serif;
+}
+
+main,nav,.hero {
+    max-width:1100px;
+    margin:auto;
+    padding:24px;
+}
+
+nav {
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    align-items:center;
+}
+
+nav a {
+    font-size:14px;
+}
+
+a {
+    color:#7dd3fc;
+}
+
+header {
+    background:radial-gradient(ellipse at 85% 20%,#373078,transparent 65%),#101c32;
+}
+
+h1 {
+    font-size:clamp(36px,6vw,72px);
+    line-height:1.08;
+    max-width:850px;
+    margin:20px 0;
+}
+
+h2 {
+    font-size:32px;
+    line-height:1.2;
+}
+
+h3 {
+    margin:0 0 8px;
+}
+
+section {
+    padding:38px 0;
+    scroll-margin-top:20px;
+}
+
+.tag {
+    color:#67e8f9;
+    letter-spacing:3px;
+    font-size:13px;
+}
+
+.hero {
+    padding:65px 24px;
+}
+
+.button,button {
+    display:inline-block;
+    background:#7dd3fc;
+    color:#102038;
+    padding:12px 20px;
+    border:0;
+    border-radius:10px;
+    font:inherit;
+    font-weight:600;
+    text-decoration:none;
+    cursor:pointer;
+}
+
+button[aria-pressed=false] {
+    background:#23324c;
+    color:#e5edf9;
+}
+
+.filters {
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+    margin:20px 0;
+}
+
+.grid {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:16px;
+}
+
+.card,details {
+    background:#152139;
+    border:1px solid #293b59;
+    border-radius:16px;
+    padding:22px;
+}
+
+details {
+    margin:12px 0;
+}
+
+summary {
+    cursor:pointer;
+    font-weight:650;
+}
+
+summary span {
+    color:#67e8f9;
+    margin-right:12px;
+}
+
+details p {
+    margin-bottom:0;
+}
+
+footer {
+    border-top:1px solid #293b59;
+    padding:30px;
+    text-align:center;
+    color:#a8b8ce;
+}
+
+svg {
+    width:100%;
+    max-width:460px;
+    display:block;
+    margin:20px auto;
+}
+
+a:focus-visible,button:focus-visible,summary:focus-visible {
+    outline:3px solid #fbbf24;
+    outline-offset:4px;
+}
+
+[hidden] {
+    display:none!important;
+}
+
+
+
+#refs li {
+    margin-bottom: 12px;
+    scroll-margin-top: 20px;
+    overflow-wrap: anywhere;
+}
+#refs li:target {
+    outline: 1px solid #67e8f9;
+    outline-offset: 4px;
+}
